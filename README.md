@@ -37,17 +37,4 @@
           <img src="https://img.shields.io/badge/ReactNative-61DAFB?style=for-the-badge&logo=React&logoColor=white">
     <br><br>
 
-  ## 📊 Github Stacks 
-  
-<p align="center">
-  <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=hanheel&utm_content=line">
-    <img src="https://render.gitanimals.org/lines/hanheel" width="600" height="120" />
-  </a>
-</p>
-
-  <a href="s">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=hanheel&theme=tokyonight&show_icons=true" width="42%" />
-  </a>
-  
-
 </div>

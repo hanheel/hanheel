@@ -1,5 +1,5 @@
 <div align='center'> 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=auto&height=150&section=header&text=Hi!%20I'm%20Hanhee&fontSize=60" />
+<img src="./assets/b1ue.svg" width="720" alt="B1ue" />
 
   ## 💌 Contact
   <p>✉️ Mail : hanhee630630@gmail.com</p>

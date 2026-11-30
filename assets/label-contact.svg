@@ -1,0 +1,6 @@
+<svg viewBox="0 0 1200 64" width="1200" height="64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CONTACT">
+<defs><linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f9bff" stop-opacity="0"/><stop offset=".5" stop-color="#7fa3ff"/><stop offset="1" stop-color="#6f9bff" stop-opacity="0"/></linearGradient></defs>
+<rect x="100" y="31" width="359" height="2" fill="url(#ln)"/><rect x="741" y="31" width="359" height="2" fill="url(#ln)"/>
+<g fill="#5b86ff"><path d="M0 -64C1.4 -7 7 -1.4 64 0C7 1.4 1.4 7 0 64C-1.4 7 -7 1.4 -64 0C-7 -1.4 -1.4 -7 0 -64Z" transform="translate(491 32) scale(.3)"/><path d="M0 -64C1.4 -7 7 -1.4 64 0C7 1.4 1.4 7 0 64C-1.4 7 -7 1.4 -64 0C-7 -1.4 -1.4 -7 0 -64Z" transform="translate(709 32) scale(.3)"/></g>
+<text x="523.0" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="30" font-weight="700" fill="#5b86ff" textLength="147.0" lengthAdjust="spacing">CONTACT</text>
+</svg>

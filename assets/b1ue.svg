@@ -44,6 +44,10 @@
   <g transform="rotate(7 600 232)" fill="none">
     <ellipse cx="600" cy="232" rx="520" ry="118" stroke="url(#r-y)" stroke-width="1.2" opacity=".8"/>
   </g>
+  <g transform="rotate(-10 600 232)">
+    <circle r="22" fill="url(#ball-y)" opacity="0"><animateMotion dur="22s" repeatCount="indefinite" begin="-3s"><mpath href="#orb-y"/></animateMotion><animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="22s" repeatCount="indefinite" begin="-3s"/></circle>
+    <circle r="13" fill="url(#ball-y)" opacity="0"><animateMotion dur="22s" repeatCount="indefinite" begin="-12.5s"><mpath href="#orb-y"/></animateMotion><animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="22s" repeatCount="indefinite" begin="-12.5s"/></circle>
+  </g>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <g stroke="#060a1c" stroke-width="58" opacity=".35" filter="url(#sh-y)" transform="translate(0 22)"><path d="M250 330V130H318a50 50 0 0 1 0 100H250M318 230h14a50 50 0 0 1 0 100H250"/>
     <path d="M450 178L502 130V330" transform="translate(-6 0)"/>
@@ -63,8 +67,8 @@
     <path d="M820 260H960a70 70 0 1 0 -22 50" transform="translate(-44 0)"/></g>
   </g>
   <g transform="rotate(-10 600 232)">
-    <circle r="22" fill="url(#ball-y)"><animateMotion dur="22s" repeatCount="indefinite" begin="-3s"><mpath href="#orb-y"/></animateMotion></circle>
-    <circle r="13" fill="url(#ball-y)"><animateMotion dur="22s" repeatCount="indefinite" begin="-12.5s"><mpath href="#orb-y"/></animateMotion></circle>
+    <circle r="22" fill="url(#ball-y)" opacity="1"><animateMotion dur="22s" repeatCount="indefinite" begin="-3s"><mpath href="#orb-y"/></animateMotion><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="22s" repeatCount="indefinite" begin="-3s"/></circle>
+    <circle r="13" fill="url(#ball-y)" opacity="1"><animateMotion dur="22s" repeatCount="indefinite" begin="-12.5s"><mpath href="#orb-y"/></animateMotion><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="22s" repeatCount="indefinite" begin="-12.5s"/></circle>
   </g>
   <circle cx="455" cy="96" r="15" fill="url(#ball-y)"/>
   <g filter="url(#s-y)" fill="#eef3ff">

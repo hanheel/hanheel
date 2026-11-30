@@ -5,9 +5,8 @@
 
 <img src="./assets/label-contact.svg" width="760" alt="Contact" />
 
-<a href="mailto:hanhee630630@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-mail-dark.svg"><img src="./assets/contact-mail-light.svg" height="60" alt="Mail: hanhee630630@gmail.com" /></picture></a>
-&nbsp;&nbsp;
-<a href="https://hanheel.tistory.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-blog-dark.svg"><img src="./assets/contact-blog-light.svg" height="60" alt="Blog: hanheel.tistory.com" /></picture></a>
+<a href="mailto:hanhee630630@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-mail-dark.svg"><img src="./assets/contact-mail-light.svg" height="64" alt="Mail" /></picture></a>
+<a href="https://hanheel.tistory.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-blog-dark.svg"><img src="./assets/contact-blog-light.svg" height="64" alt="Blog" /></picture></a>
 
 <br /><br />
 

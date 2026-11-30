@@ -53,10 +53,6 @@
     <path d="M450 178L502 130V330" transform="translate(-6 0)"/>
     <path d="M600 190V270a60 60 0 0 0 120 0V190M720 270V330" transform="translate(-22 0)"/>
     <path d="M820 260H960a70 70 0 1 0 -22 50" transform="translate(-44 0)"/></g>
-    <g stroke="#3d465c" stroke-width="64"><path d="M250 330V130H318a50 50 0 0 1 0 100H250M318 230h14a50 50 0 0 1 0 100H250"/>
-    <path d="M450 178L502 130V330" transform="translate(-6 0)"/>
-    <path d="M600 190V270a60 60 0 0 0 120 0V190M720 270V330" transform="translate(-22 0)"/>
-    <path d="M820 260H960a70 70 0 1 0 -22 50" transform="translate(-44 0)"/></g>
     <g stroke="url(#rim-y)" stroke-width="60"><path d="M250 330V130H318a50 50 0 0 1 0 100H250M318 230h14a50 50 0 0 1 0 100H250"/>
     <path d="M450 178L502 130V330" transform="translate(-6 0)"/>
     <path d="M600 190V270a60 60 0 0 0 120 0V190M720 270V330" transform="translate(-22 0)"/>
